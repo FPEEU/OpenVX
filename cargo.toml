@@ -1,0 +1,12 @@
+
+[package]
+name = "OpenVX Beta 1.0.0"
+version = "1.0.0"
+edition = "2021"
+ 
+[dependencies]
+macroquad = "0.4"
+ 
+[profile.dev]
+opt-level = 2
+ 
